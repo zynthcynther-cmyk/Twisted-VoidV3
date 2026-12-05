@@ -1,0 +1,20 @@
+name: TwistedVoidV2
+version: '1.2.0'
+main: me.twistedvoid.TwistedVoidPlugin
+description: An endless dimension of twisted arm islands, plus throwable nunchucks.
+api-version: '26.3'
+commands:
+  twistedvoid:
+    description: Enter or leave the Twisted Void
+    usage: /twistedvoid [enter|leave]
+    aliases: [tv]
+    permission: twistedvoid.travel
+  nunchucks:
+    description: Give nunchucks
+    usage: /nunchucks <type|all> [player]
+    permission: twistedvoid.give
+permissions:
+  twistedvoid.travel:
+    default: op
+  twistedvoid.give:
+    default: op
